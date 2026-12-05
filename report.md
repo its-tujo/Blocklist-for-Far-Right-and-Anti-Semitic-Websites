@@ -1,5 +1,5 @@
 # Blocklist Sync Report
-Generated: 2026-12-05T15:01:17.207213+00:00 UTC
+Generated: 2026-12-05T23:42:51.092744+00:00 UTC
 
 ## Summary
 - Total domains: 66
