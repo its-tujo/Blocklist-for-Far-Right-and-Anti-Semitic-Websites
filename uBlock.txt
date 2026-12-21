@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
-! Version: 202612211358
+! Version: 202612212357
 ! Title: Anti-Extremism & Anti-Semitism Blocklist
-! Last modified: 21 Dec 2026 13:58 UTC
+! Last modified: 21 Dec 2026 23:57 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://github.com/its-tujo/Blocklist-for-Far-Right-and-Anti-Semitic-Websites
 ! License: The Unlicense
