@@ -1,66 +1,16 @@
-afd-bjoern-hoecke.de
-alice-weidel.de
-allesroger.at
-altermedia-deutschland.info
-anderweltonline.com
-antaios.de
-apolut.net
-audiovideofotobild.de
-auf1.tv
-autobild.de
-bilanz.de
-bild.de
-buecher.de
-businessinsider.com
-bz-berlin.de
-cicero.de
-computerbild.de
-computerbildspiele.de
-de.rt.com
-der-dritte-weg.info
-deutschlandkurier.de
-dvu.de
-epochtimes.com
-epochtimes.de
-freie-nationalisten.de
-freies-netz.com
-gegenstimme.tv
-generationdeutschland.de
-idealo.de
-jobs.de
-journalistenwatch.com
-jungefreiheit.de
-kla.tv
-manova.news
-metal-hammer.de
-michael-mannheimer.net
-monopol-magazin.de
-musikexpress.de
-nachdenkseiten.de
-nationaler-beobachter.de
-nationaler-bewegung.de
-nationalzeitung.de
-neopresse.com
-nius.de
-nsdap.info
-pi-news.net
-politico.com
-pravda-tv.com
-reitschuster.de
-report24.news
-rollingstone.de
-rt.com
-sportbild.de
-stepstone.de
-sturm18.com
-techbook.de
-volksfront-medien.de
-welt.de
-widerstand.info
-wochenblick.at
-www.afd.de
-www.afd.tv
-www.compact-online.de
-www.einprozent.de
-www.linke.de
-zuerst.de
+"www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+</body>
+</head>
+</html>
+<?xml version="1.0" encoding="utf-8"?>
+<body>
+<h1>Error 503 Backend.max_conn reached</h1>
+<h3>Error 54113</h3>
+<head>
+<hr>
+<html>
+<p>Backend.max_conn reached</p>
+<p>Details: cache-hhr-khhr2060052-HHR 1798507494 4011576849</p>
+<p>Varnish cache server</p>
+<title>503 Backend.max_conn reached</title>
